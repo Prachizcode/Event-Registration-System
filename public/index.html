@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Event Registration Form</h1>
+
+        <form action="/register" method="POST">
+            <input type="text" name="name" placeholder="Enter Name" required>
+            <input type="email" name="email" placeholder="Enter Email" required>
+
+            <select name="event" required>
+                <option value="">Select Event</option>
+                <option value="Coding Competition">Coding Competition</option>
+                <option value="Web Development Workshop">Web Development Workshop</option>
+                <option value="Hackathon">Hackathon</option>
+            </select>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <br>
+        <a href="/participants">View Participants</a>
+    </div>
+</body>
+</html>
