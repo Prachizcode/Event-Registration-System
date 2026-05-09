@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Event Registration System
 
 ## Features
@@ -20,3 +21,6 @@ npm start
 5. Open browser:
 
 http://localhost:3000
+=======
+# Event-Registration-System
+>>>>>>> 5e1304b22e25629ced76828fea04f08863d58db8
